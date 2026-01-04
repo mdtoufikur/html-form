@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10,27 +10,66 @@
         <h1>Create Input a Form</h1>
     </div>
         <form action="">
+            <div>
             <label for="name">Your Full Name</label>
             <input type="text" class="name" placeholder="your full name">
+            </div>
             <br>
+            <div>
             <label for="father">Your Father Name</label>
             <input type="text" class="name" placeholder="Your father name">
+            </div>
             <br>
+            <div>
             <label for="mother">Your Mother Name</label>
             <input type="text" class="name" placeholder="Your mother name">
+            </div>
             <br>
+            <div>
             <label for="email">Email</label>
             <input type="text" class="name" placeholder="Write your email">
+            </div>
             <br>
+            <div>
             <label for="Contact">Contact</label>
             <input type="text" placeholder="Your valid contact number">
-            <br>
+           </div>
+           <br>
+           <div>
             <label for="country" aria-placeholder="country">Country</label> 
-            <select name="" id="">
-                <option value="">Bangladesh</option>
-                <option value="">India</option>
-                <option value="">Pakistan</option>
+            <select name="country" id="country">
+                <option value="" disabled selected>Select your country</option>
+                <option value="bangladesh">Bangladesh</option>
+                <option value="india">India</option>
+                <option value="pakistan">Pakistan</option>
             </select>
+            </div>
+            <br>
+            <div>
+            <label for="gender">Gender</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
+           </div>
+           <br>
+           <div>
+            <label for="date of birth">Date of Birth</label>
+            <input type="date" name="date of birth" id="date of birth">
+            </div>
+            <br>
+            <div>
+                <label for="relation">Relation:</label>
+                <input type="radio" name="relation" value="married"> Married
+                <input type="radio" name="relation" value="unmarried"> Unmarried
+            </div>
+            <br>
+            <div>
+                <label for="do you agree?">Do you Agree?</label>
+                <input type="checkbox">
+            </div>
+            <br>
+            <input type="submit">
+            <input type="reset">
         </form>
     
 </body>
